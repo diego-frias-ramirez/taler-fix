@@ -1,0 +1,58 @@
+# Dependencias
+
+node_modules/
+
+package-lock.json
+
+# Logs
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos de entorno
+
+.env
+.env.local
+.env.*.local
+
+# Build / producción
+
+dist/
+build/
+
+# Archivos del sistema
+
+.DS_Store
+Thumbs.db
+
+# IDE / editores
+
+.vscode/
+.idea/
+
+# Coverage (tests)
+
+coverage/
+
+# Archivos temporales
+
+*.tmp
+*.temp
+
+# Cache
+
+.cache/
+.next/
+.nuxt/
+
+# Archivos de lock opcionales (elige según tu gestor)
+
+# package-lock.json
+
+# yarn.lock
+
+# pnpm-lock.yaml
